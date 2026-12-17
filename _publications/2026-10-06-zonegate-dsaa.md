@@ -4,14 +4,15 @@ collection: publications
 category: conferences
 permalink: /publication/zonegate-dsaa
 excerpt: "ZoneGate: an auditable per-zone gate that decides where vision-language models can assist CCTV safety review in an operating steel plant, and where a human safety officer must take over."
-date: 2026-10-01
-venue: "IEEE International Conference on Data Science and Advanced Analytics (DSAA 2026), Special Session LLFM"
+date: 2026-10-06
+venue: "13th IEEE International Conference on Data Science and Advanced Analytics (DSAA 2026), New Delhi, India"
 pdfurl: "/files/DSAA26_ppr.pdf"
 slidesurl: "/files/ZoneGate_DSAA.pdf"
+certificateurl: "/files/ZoneGate_DSAA2026_Presentation_Certificate.pdf"
 citation: >-
   SN Reddy Yarrabothula, Manisha Chawla, and Gagan Raj Gupta,
   "ZoneGate: Deployment-Readiness Audit of Vision-Language Models for Industrial Safety Monitoring,"
-  <i>IEEE International Conference on Data Science and Advanced Analytics (DSAA 2026)</i>, 2026.
+  <i>13th IEEE International Conference on Data Science and Advanced Analytics (DSAA 2026)</i>, New Delhi, India, October 6–9, 2026.
 ---
 
 ## Overview
@@ -24,6 +25,7 @@ Through a live pilot at the plant, nine VLMs were audited across 1,345 CCTV clip
 
 - **PDF:** [Download Paper](/files/DSAA26_ppr.pdf)
 - **Slides:** [View Presentation](/files/ZoneGate_DSAA.pdf)
+- **Certificate:** [Presentation Certificate](/files/ZoneGate_DSAA2026_Presentation_Certificate.pdf)
 
 ## Abstract
 

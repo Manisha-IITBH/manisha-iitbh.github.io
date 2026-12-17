@@ -114,6 +114,11 @@
           {% assign sep = " | " %}
         {% endif %}
 
+        {% if post.certificateurl %}
+          {{ sep }}<a href="{{ post.certificateurl }}">Certificate</a>
+          {% assign sep = " | " %}
+        {% endif %}
+
         {% if post.bibtexurl %}
           {{ sep }}<a href="{{ post.bibtexurl }}">BibTeX</a>
         {% endif %}
@@ -152,6 +157,11 @@
 
         {% if post.codeurl %}
           {{ sep }}<a href="{{ post.codeurl }}">Code</a>
+          {% assign sep = " | " %}
+        {% endif %}
+
+        {% if post.certificateurl %}
+          {{ sep }}<a href="{{ post.certificateurl }}">Certificate</a>
           {% assign sep = " | " %}
         {% endif %}
 
